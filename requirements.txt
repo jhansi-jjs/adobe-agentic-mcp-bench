@@ -1,0 +1,4 @@
+# Core harness uses Python standard library only (urllib, json, dataclasses, unittest).
+# Optional for plotting results:
+matplotlib>=3.8.0
+pytest>=8.0.0
