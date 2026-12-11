@@ -40,10 +40,10 @@ python analyze_results.py
 <!-- MCP_BENCH_START -->
 | Model | Strategy | Task Completion % (↑) | Tool Accuracy % (↑) | Schema Violation % (↓) | Fault Recovery % (↑) | Avg Turns | Avg Tokens | Latency ms |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| `ollama:llama3:latest` | `direct_zeroshot` | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ |
-| `ollama:llama3:latest` | `react_cot` | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ |
-| `ollama:llama3:latest` | `schema_guided_retry` | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ |
-| `ollama:llama3:latest` | `planner_executor_router` | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ |
+| `ollama:llama3.2:3b` | `direct_zeroshot` | 0.0% | 26.1% | 45.7% | 0.0% | 1.35 | 1764 | 85016.3 |
+| `ollama:llama3.2:3b` | `react_cot` | 0.0% | 24.4% | 88.1% | 100.0% | 6.13 | 12252 | 31235.3 |
+| `ollama:llama3.2:3b` | `schema_guided_retry` | 0.0% | 62.8% | 65.9% | 100.0% | 5.72 | 10151 | 21552.3 |
+| `ollama:llama3.2:3b` | `planner_executor_router` | 0.0% | 54.9% | 65.6% | 100.0% | 7.50 | 7680 | 26103.8 |
 <!-- MCP_BENCH_END -->
 
 ---

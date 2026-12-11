@@ -1,0 +1,50 @@
+[
+  {
+    "model": "ollama:llama3.2:3b",
+    "strategy": "direct_zeroshot",
+    "num_tasks": 60,
+    "completion_pct": 0.0,
+    "tool_accuracy_pct": 26.11,
+    "schema_violation_pct": 45.74,
+    "fault_recovery_pct": 0.0,
+    "avg_turns": 1.35,
+    "avg_tokens": 1764.5,
+    "mean_latency_ms": 85016.3
+  },
+  {
+    "model": "ollama:llama3.2:3b",
+    "strategy": "react_cot",
+    "num_tasks": 60,
+    "completion_pct": 0.0,
+    "tool_accuracy_pct": 24.44,
+    "schema_violation_pct": 88.14,
+    "fault_recovery_pct": 100.0,
+    "avg_turns": 6.13,
+    "avg_tokens": 12251.6,
+    "mean_latency_ms": 31235.3
+  },
+  {
+    "model": "ollama:llama3.2:3b",
+    "strategy": "schema_guided_retry",
+    "num_tasks": 60,
+    "completion_pct": 0.0,
+    "tool_accuracy_pct": 62.78,
+    "schema_violation_pct": 65.89,
+    "fault_recovery_pct": 100.0,
+    "avg_turns": 5.72,
+    "avg_tokens": 10151.2,
+    "mean_latency_ms": 21552.3
+  },
+  {
+    "model": "ollama:llama3.2:3b",
+    "strategy": "planner_executor_router",
+    "num_tasks": 60,
+    "completion_pct": 0.0,
+    "tool_accuracy_pct": 54.86,
+    "schema_violation_pct": 65.64,
+    "fault_recovery_pct": 100.0,
+    "avg_turns": 7.5,
+    "avg_tokens": 7679.9,
+    "mean_latency_ms": 26103.8
+  }
+]
